@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TouchRS</string>
+    <string name="accessibility_service_label">TouchRS 音量键快捷开关</string>
+    <string name="accessibility_service_description">监听音量上键以快速启用或暂停 TouchRS 虚拟右摇杆触摸区域，不会读取或上传任何屏幕内容。</string>
+</resources>

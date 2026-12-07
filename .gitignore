@@ -1,0 +1,16 @@
+.env/
+.ref/
+.gradle/
+.idea/
+local.properties
+*.iml
+build/
+app/build/
+captures/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.jks
+*.keystore
+
