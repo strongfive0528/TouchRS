@@ -2,6 +2,8 @@
 
 **TouchRS** 是一款面向 Android 的原生虚拟右摇杆应用，专为 **Moonlight**、**Steam Link** 等游戏串流客户端及双屏安卓掌机设计，将触摸屏滑动速度（一阶导数）平滑映射为虚拟 Xbox One S 手柄的右摇杆输入。
 
+<img width="2400" height="1080" alt="Screenshot_2026-12-06-09-44-04-750_com peasyo rs" src="https://github.com/user-attachments/assets/edb28e87-70bf-41b6-9ad7-5f1b55fce6be" />
+
 ## 核心特性
 
 - **Shizuku + `/dev/uinput` 虚拟手柄**
